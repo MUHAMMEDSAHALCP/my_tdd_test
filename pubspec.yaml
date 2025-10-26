@@ -1,0 +1,28 @@
+name: my_tdd_test
+description: A Flutter project focused on Test-Driven Development (TDD) practices.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  flutter_bloc: ^8.0.0  # For state management
+  get_it: ^7.2.0        # Dependency injection
+  http: ^1.2.2          # For API calls
+  equatable: ^2.0.5     # For value comparison
+  dartz: ^0.10.1        # Functional programming utilities (for Either)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  mocktail: ^1.0.0      # For mocking classes and dependencies
+  bloc_test: ^9.1.0     # For testing BLoC state management
+
+flutter:
+  uses-material-design: true
